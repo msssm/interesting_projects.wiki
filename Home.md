@@ -2,5 +2,6 @@ Collection of interesting projects of students from previous years divided by to
 
 
 * [Traffic Modeling](https://github.com/msssm/interesting_projects/wiki/Traffic) 
+* [Biology Modeling](https://github.com/msssm/interesting_projects/wiki/Biology) 
 
 
