@@ -12,7 +12,7 @@ Alexander Jöhl and Tomáš Nyitray
 https://github.com/jjoolloo/Swiss-Slovak-misunderstanding
 
 
-## 2011 SS
+## 2011 FS
 
 ### Pedestrian Dynamics Airplane Evacuation Simulation
 Philipp Heer and Lukas Bühler
