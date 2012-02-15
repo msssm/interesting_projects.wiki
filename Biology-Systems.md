@@ -9,3 +9,8 @@ https://github.com/mircicd/Cataglyphis-fortis
 Georg Wiedebach & Wolf Vollprecht
 
 https://github.com/georgwi/TAAB
+
+### Desert Ant Behavior
+Vittorio Megaro and Emanuele Rudel
+
+https://github.com/erudel/desert_ant_behavior_gordonteam
