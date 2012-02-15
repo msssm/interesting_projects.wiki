@@ -1,4 +1,3 @@
-
 ## 2011 HS
 
 ### Modelling of traffic on a German highway based on consideration of driver individualities
@@ -9,3 +8,7 @@ Andreas Horni & Lara Montini & Rashid A. Waraich
 
 https://github.com/andreas77/LaHowara
 
+### Modeling of traffic dynamics in a two lane system
+GhoshJyotishman, Varna Achinta
+
+https://github.com/ghoshvarna/Tlm
