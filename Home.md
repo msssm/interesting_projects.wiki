@@ -2,7 +2,6 @@ Collection of interesting projects of students from previous years divided by to
 
 
 * [Traffic Modeling](https://github.com/msssm/interesting_projects/wiki/Traffic) 
-* [Biology Modeling](https://github.com/msssm/interesting_projects/wiki/Biology) 
 * [Conflict Modelling](https://github.com/msssm/interesting_projects/wiki/Conflict-Modelling)
 * [Economics](https://github.com/msssm/interesting_projects/wiki/Economics)
 * [Evacuation Scenarios](https://github.com/msssm/interesting_projects/wiki/Evacuation-Scenarios)
