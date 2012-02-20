@@ -10,3 +10,4 @@ Collection of interesting projects of students from previous years divided by to
 * [Opinion Formation](https://github.com/msssm/interesting_projects/wiki/Opinion-Formation)
 * [Queue Systems](https://github.com/msssm/interesting_projects/wiki/Queue-Systems)
 * [Trail Formation](https://github.com/msssm/interesting_projects/wiki/Trail-Formation)
+* [Biology Systems](https://github.com/msssm/interesting_projects/wiki/Biology-Systems)
