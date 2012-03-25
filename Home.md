@@ -11,3 +11,4 @@ Collection of interesting projects of students from previous years divided by to
 * [Queue Systems](https://github.com/msssm/interesting_projects/wiki/Queue-Systems)
 * [Trail Formation](https://github.com/msssm/interesting_projects/wiki/Trail-Formation)
 * [Biology Systems](https://github.com/msssm/interesting_projects/wiki/Biology-Systems)
+* [Train Boarding](https://github.com/msssm/interesting_projects/wiki/Train-Boarding)
