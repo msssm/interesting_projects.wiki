@@ -4,3 +4,10 @@
 Sebastian Heinekamp, Tileman Conring and Fabian Wermelinger
 
 https://github.com/tconring/Arabian-Spring
+
+## 2011 FS
+
+### Opinion formation by ”employed agents” in social networks 
+Stefan Brugger and Christoph Schwirzer
+
+https://github.com/msssm/Informed_Agents
