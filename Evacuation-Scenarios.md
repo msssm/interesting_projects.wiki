@@ -24,6 +24,4 @@ https://github.com/msssm/Airplane_Evacuation_2011_FS
 ### Modeling the 2010 Love Parade Evacuation
 C. Fougner and J. Guthrie
 
-https://github.com/msssm/Airplane_Evacuation_2011_FS
-
 https://github.com/msssm/Love_Parade_2010
