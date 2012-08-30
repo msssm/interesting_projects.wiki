@@ -1,3 +1,9 @@
+## 2012 HS
+
+### Train platform dynamics
+Hänni Dominic, Manser Patrick, Zoller Stefan
+
+https://github.com/manserpa/pedestrian_dynamics_BlueMen
 ## 2011 HS
 
 ### Train Jammin
