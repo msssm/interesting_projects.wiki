@@ -1,3 +1,15 @@
+## 2012 HS
+
+### Hospital Evacuation
+Andric Nemanja, Balestra Gioele, Betts Duncan, Fattorini Elisa
+
+https://github.com/Nemanja100/Hospital_evacuation42
+
+### Modelling Situations of Evacuation in a Multi-level Building
+Hans Hardmeier, Andrin Jenal , Beat Kueng, Felix Thaler
+
+https://github.com/msssm/MultiLevelEvacuation_with_custom_C_code
+
 ## 2011 HS
 
 ### Evacuation bottleneck in case of flood events
