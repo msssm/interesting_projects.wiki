@@ -6,7 +6,7 @@ https://github.com/chrisss/learningDynamicsInSocialDilemma
 ### Currency Wars: Who will win the currency wars
 Valencia Guillermo
 
-https://github.com/gvalencia/project_template
+https://github.com/msssm/currency_war
 ## 2011 HS
 
 ### The Prisoners
