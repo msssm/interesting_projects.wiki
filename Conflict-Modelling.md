@@ -1,4 +1,4 @@
-## 2012 HS
+## 2012 FS
 
 ### Folks In Civil Conflicts
 Florian Gubler, Christian Käslin, Simon Schaefer
