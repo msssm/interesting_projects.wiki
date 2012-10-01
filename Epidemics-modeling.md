@@ -1,4 +1,4 @@
-## 2012 HS
+## 2012 FS
 
 ### Epidemic Simulation
 Christian Jordi, Yannick Schmid, Pascal Stücheli
