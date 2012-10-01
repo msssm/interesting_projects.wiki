@@ -1,4 +1,4 @@
-## 2012 HS
+## 2012 FS
 
 ### Train platform dynamics
 Hänni Dominic, Manser Patrick, Zoller Stefan
