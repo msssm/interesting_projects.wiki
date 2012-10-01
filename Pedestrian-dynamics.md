@@ -1,4 +1,4 @@
-## 2012 HS
+## 2012 FS
 
 ### Crowd Flow Optimization
 Flöry Nikolaus, Omeradzic Amir, Zengerle Thomas
