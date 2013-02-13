@@ -10,4 +10,4 @@ https://github.com/ajvan/mediabiasvoting
 ### Network-Based Modeling for the Spread of Scientific Ideas
 Mayra Bermudez, Veronika Boskova, Sarah Grimm, Rzgar Hosseini
 
-https://github.com/maybmdz/msssm-project_template-maybmdz--project_template-
+https://github.com/maybmdz/??? [broken link]
