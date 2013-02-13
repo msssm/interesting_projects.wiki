@@ -3,7 +3,7 @@
 ### Network-Based Modeling for the Spread of Scientific Ideas
 Mayra Bermudez, Veronika Boskova, Sarah Grimm, Rzgar Hosseini
 
-https://github.com/maybmdz/??? [broken link]
+https://github.com/maybmdz/NetworkBased-Modeling-for-the-Spread-of-Scientific-Ideas
 
 ## 2011 HS
 
