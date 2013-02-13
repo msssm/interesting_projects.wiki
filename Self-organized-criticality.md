@@ -3,8 +3,7 @@
 ### Self-Organized Criticality and Phase Transitions in a Forest Fire Model
 Nishant Dogra, Michael Wild
 
-https://github.com/wildmic/Forest-Fire-SOC/blob/master/project_proposal.md
-
+https://github.com/wildmic/Forest-Fire-SOC/
 ## 2012 FS
 
 ###Self-Organized Criticality in Sandpile Models
