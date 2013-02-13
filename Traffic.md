@@ -14,3 +14,10 @@ https://github.com/andreas77/LaHowara
 Ghosh Jyotishman, Varna Achinta
 
 https://github.com/ghoshvarna/Tlm
+
+## 2012 HS
+
+### The influence of a speed limit reduction on a traffic jam
+Lukas Stadelmann, Martin Wermelinger
+
+https://github.com/martiwer/project_Lukas_Martin_msssm
