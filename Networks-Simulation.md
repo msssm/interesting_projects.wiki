@@ -1,3 +1,10 @@
+## 2012 HS
+
+### Ticket inspection behaviour and its influence on fare evasion
+Ammann Jens, Bischofberger Lukas
+
+https://github.com/ammmannj/fare-doging/
+
 ## 2011 HS
 
 ### Simulating the Deployment of an Arabian Spring Movement
