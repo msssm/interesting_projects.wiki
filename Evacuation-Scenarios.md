@@ -1,3 +1,11 @@
+## 2012 HS
+
+### Modeling of a passenger ship evacuation
+Brechbuehler Raphael, Eugster Manuela, Reber Andreas, Schmid Fabian
+
+https://github.com/maeugste/ship-evacuation
+
+
 ## 2012 FS
 
 ### Hospital Evacuation
