@@ -4,6 +4,7 @@ Collection of interesting projects of students from previous years divided by to
 * [Traffic Modeling](https://github.com/msssm/interesting_projects/wiki/Traffic)
 * [Pedestrian Dynamics](https://github.com/msssm/interesting_projects/wiki/Pedestrian Dynamics) 
 * [Conflict Modelling](https://github.com/msssm/interesting_projects/wiki/Conflict-Modelling)
+* [Dynamical Systems](https://github.com/msssm/interesting_projects/wiki/Dynamical-Systems)
 * [Economics and Finance](https://github.com/msssm/interesting_projects/wiki/Economics-and-Finance)
 * [Evacuation Scenarios](https://github.com/msssm/interesting_projects/wiki/Evacuation-Scenarios)
 * [Epidemics Modeling](https://github.com/msssm/interesting_projects/wiki/Epidemics-Modeling)
