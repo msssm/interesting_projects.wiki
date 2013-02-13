@@ -1,3 +1,10 @@
+## 2012 HS
+
+### Financial Markets
+Potamias Dimitrios
+
+https://github.com/dgpota/Artificial_Market_HS2012
+
 ## 2011 HS
 
 ### Simulating the Dynamics of Housing Bubbles
