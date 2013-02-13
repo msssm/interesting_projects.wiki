@@ -5,6 +5,10 @@ Brechbuehler Raphael, Eugster Manuela, Reber Andreas, Schmid Fabian
 
 https://github.com/maeugste/ship-evacuation
 
+### Simulating a panic on a cruise ship
+Vartok Benedek, Weinbuch Johannes
+
+https://github.com/jogi91/evacuation_Bottleneck2012
 
 ## 2012 FS
 
