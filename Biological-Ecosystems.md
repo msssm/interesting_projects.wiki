@@ -5,6 +5,11 @@ Naterop Luca, Prasad Nishant, Petrides Ioannis
 
 https://github.com/LucNaterop/fish-swarms
 
+### Bee Hive Simulation
+Gugler Stefan, Huwyler Elias, Tschopp Fabian
+
+https://github.com/naibaf7/Hive-Simulation
+
 
 ## 2011 HS
 
