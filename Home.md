@@ -1,5 +1,6 @@
 Collection of interesting projects of students from previous years divided by topic.
 
+* [Conventions](https://github.com/msssm/interesting_projects/wiki/Conventions)
 * [Opinion Formation](https://github.com/msssm/interesting_projects/wiki/Opinion-Formation)
 * [Economics and Finance](https://github.com/msssm/interesting_projects/wiki/Economics-and-Finance)
 * [Epidemics Modeling](https://github.com/msssm/interesting_projects/wiki/Epidemics-Modeling)
