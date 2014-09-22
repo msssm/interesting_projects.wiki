@@ -1,3 +1,11 @@
+## 2014 FS
+
+### Traffic simulation in the city of Zurich
+Jan Dörrie, Simone Forte, Charalampos Gkonos, Athina Korfiati
+
+https://github.com/GkonosCharalampos/Zurich-Traffic-Group
+
+
 ## 2012 HS
 
 ### The influence of a speed limit reduction on a traffic jam
