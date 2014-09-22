@@ -5,6 +5,11 @@ Kaelin Ruben, Misteli Patrick
 
 https://github.com/mistelip/CircleOfLife/
 
+### Solving travelling salesman problem using ant colony systems
+Giandrin Barandun, Raphaela Wagner
+
+https://github.com/rwagner1/Solving-TSP-using-ACS
+
 
 ## 2013 HS
 
