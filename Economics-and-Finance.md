@@ -1,3 +1,11 @@
+## 2014 FS
+
+### Systemic risk in network model of financial shock speading
+Kalinowski Pawel, Park Sanggil, Walser Dario
+
+https://github.com/sanggilpark/PADASA
+
+
 ## 2012 HS
 
 ### Financial Markets
