@@ -15,4 +15,4 @@ Collection of interesting projects of students from previous years divided by to
 * [Evacuation Scenarios](https://github.com/msssm/interesting_projects/wiki/Evacuation-Scenarios)
 * [Traffic Modeling](https://github.com/msssm/interesting_projects/wiki/Traffic)
 * [Trail Formation](https://github.com/msssm/interesting_projects/wiki/Trail-Formation)
-* [Pedestrian Dynamics](https://github.com/msssm/interesting_projects/wiki/Pedestrian Dynamics) 
+* [Pedestrian Dynamics](https://github.com/msssm/interesting_projects/wiki/Pedestrian-Dynamics) 
